@@ -764,7 +764,10 @@ html.light .hero-badge {
   box-shadow: 0 4px 24px var(--card-shadow);
   position: relative;
   overflow: hidden;
-  transition: transform var(--transition-normal), border var(--transition-normal);
+  height: auto;
+  min-height: min-content;
+  transition: transform var(--transition-normal),
+              border var(--transition-normal);
 }
 
 .bento-card:hover {
