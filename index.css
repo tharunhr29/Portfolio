@@ -750,8 +750,8 @@ html.light .hero-badge {
    ========================================================================== */
 .bento-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  grid-auto-rows: 200px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: minmax(200px, auto);
   gap: 24px;
 }
 
