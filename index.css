@@ -2137,3 +2137,9 @@ html.light .cert-actions {
     grid-template-columns: 1fr;
   }
 }
+.bento-card-text,
+.bento-card-text-sm,
+.highlight-item {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
