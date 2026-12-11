@@ -175,12 +175,13 @@ function initTypewriter() {
   const textElement = document.getElementById('typing-text');
   if (!textElement) return;
 
-  const roles = [
-    'Full Stack MERN Developer',
-    'MERN Stack Specialist',
-    'Scalable App Architect',
-    'UI/UX Design Enthusiast'
-  ];
+const roles = [
+  "Software Engineer",
+  "Full Stack Developer",
+  "Backend Developer",
+  "Frontend Developer",
+  "Java & Python Developer"
+];
 
   let roleIndex = 0;
   let charIndex = 0;
